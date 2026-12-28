@@ -1,0 +1,6 @@
+master_*.csv
+.Renviron
+.Rhistory
+.RData
+.DS_Store
+.ipynb_checkpoints/
